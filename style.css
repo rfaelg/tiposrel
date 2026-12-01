@@ -12,11 +12,30 @@
 .revelar{
   opacity: 0;
   transform: translateY(20px);
-  transition: 1.5s;
+  transition: 2s;
 }
 .visivel{
   opacity: 1;
   transform: translateY(0);
+}
+body{
+  padding: 10px;
+}
+header{
+  background-color: #3F1B91;
+  padding: 15px;
+  border-radius: 10px;
+}
+header h1{
+  font-variant: small-caps;
+}
+header button{
+  background-color: #3D00C8;
+  border-style: solid;
+  border-color: #190053;
+  padding: 3px;
+  font-style: 1.1em;
+  border-radius: 5px;
 }
 table{
   border-collapse: collapse;
